@@ -6,6 +6,8 @@ A JavaScript testing framework for the real world
 <br/>
 By the way, you can ⭐️ the project to support it 😊
 
+The docs aren't fully written.
+
 
 [![GitHub release](https://img.shields.io/github/release/arguiot/EyeJS.svg)](https://github.com/arguiot/EyeJS/releases)
 [![Build Status](https://travis-ci.org/arguiot/EyeJS.svg?branch=master)](https://travis-ci.org/arguiot/EyeJS)
