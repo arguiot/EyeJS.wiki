@@ -3,4 +3,5 @@
 - #### $ API
   * [.Equal](https://github.com/arguiot/EyeJS/wiki/.Equal())
   * [.Match](https://github.com/arguiot/EyeJS/wiki/.Match)
- 
+  * [.is](https://github.com/arguiot/EyeJS/wiki/.is)
+  * [.isCloseTo](https://github.com/arguiot/EyeJS/wiki/.isCloseTo)
