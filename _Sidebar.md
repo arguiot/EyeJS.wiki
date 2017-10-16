@@ -2,6 +2,7 @@
 - [Getting Started: Installation](https://github.com/arguiot/EyeJS/wiki/Getting-Started:-installation)
 - [The Core Language](https://github.com/arguiot/EyeJS/wiki/The-Core-Language)
 - [$, How it Works?](https://github.com/arguiot/EyeJS/wiki/$,-how-it-works%3F)
+- [FAQ](https://github.com/arguiot/EyeJS/wiki/FAQ)
 - #### $ API
   * [.Equal](https://github.com/arguiot/EyeJS/wiki/.Equal())
   * [.Match](https://github.com/arguiot/EyeJS/wiki/.Match)
