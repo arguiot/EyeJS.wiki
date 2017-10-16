@@ -6,6 +6,8 @@ EyeJS is compatible with all major versions of Node. We test EyeJS with:
 - Node 8
 - Latest Node version
 
+⚠️ EyeJS can only run browser tests on Node 8.
+
 For the browsers, expect it to run in modern browsers. We don't test on a lot of browsers, but we are optimising EyeJS for Chrome and Safari.
 
 ## Can we use EyeJS in big projects?
