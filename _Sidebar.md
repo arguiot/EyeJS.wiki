@@ -12,3 +12,4 @@
   * [.toRun](https://github.com/arguiot/EyeJS/wiki/.toRun)
   * [.visual](https://github.com/arguiot/EyeJS/wiki/.visual)
   * [.length](https://github.com/arguiot/EyeJS/wiki/.length)
+  * [Sizes and Weight](https://github.com/arguiot/EyeJS/wiki/size)
