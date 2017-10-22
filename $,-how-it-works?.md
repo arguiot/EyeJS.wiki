@@ -17,10 +17,16 @@ function ($) {
 }
 ```
 
-Which means that we can use operators on it. Let's say you want the 'not' operator, you simply can use:
+### The 'not' operator
+In `v0.2`, because of error messages, you now can't use `!` to simulate a false condition. That's why we introduce a new method:
+
 ```js
-$ => !$(1).is('number')
+eye.test("false condition", "node",
+	$ => $(true).Equal(false, false)
+)
 ```
+As you can see, you simply have to add a `false` at the end of any function to explicitly say that the condition is false.
+
 
 ----
 
