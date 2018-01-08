@@ -52,9 +52,9 @@ eye.checkout(); // What's that? Wait a second, we'll come to that later
 ```
 test.js
 ```js
-eye.test("Browser test", "browser", path.join(testFileDir, "index.html"))
+eye.test("Browser test", "browser", path.join(__testDir, "index.html"))
 ```
-As you can see, we need to join 2 paths, the `testFileDir` and our html file. The `testFileDir` will represent the folder where the `test.js` file is executed.
+As you can see, we need to join 2 paths, the `__testDir` and our html file. The `__testDir` will represent the folder where the `test.js` file is executed.
 
 In the HTML file, you see that `eye` has a new instance: `checkout`. This instance is unique to browser tests, will submit all the result to the original `eye` command and close the window.
 
