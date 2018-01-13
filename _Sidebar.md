@@ -13,3 +13,4 @@
   * [.visual](https://github.com/arguiot/EyeJS/wiki/.visual)
   * [.length](https://github.com/arguiot/EyeJS/wiki/.length)
   * [Sizes and Weight](https://github.com/arguiot/EyeJS/wiki/size)
+  * [.perf](https://github.com/arguiot/EyeJS/wiki/.perf)
